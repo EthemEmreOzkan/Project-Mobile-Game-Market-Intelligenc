@@ -1,0 +1,4 @@
+Model,Accuracy,Macro_F1,Weighted_F1
+TextCNN (1D-CNN),0.8562,0.7297,0.8639
+BiLSTM (RNN),0.8066,0.651,0.826
+DistilBERT (Transformer),0.912,0.8278,0.9136
